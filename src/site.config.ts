@@ -3,7 +3,7 @@ import type { CardListData, Config, IntegrationUserConfig, ThemeUserConfig } fro
 export const theme: ThemeUserConfig = {
   title: 'Vincent Zheng',
   author: 'Vincent Zheng',
-  description: 'Robot Agent & Real-World Evaluation — Turning Embodied AI into Reliable Physical Systems',
+  description: 'Exploring Embodied AI & Real-World Robot Evaluation',
   favicon: '/favicon/favicon.ico',
   socialCard: '/images/social-card.png',
   locale: {
@@ -27,8 +27,7 @@ export const theme: ThemeUserConfig = {
   customCss: [],
   header: {
     menu: [
-      { title: 'Docs', link: '/docs' },
-      { title: 'Blog', link: '/blog' },
+      { title: 'Reading Notes', link: '/docs' },
       { title: 'Projects', link: '/projects' },
       { title: 'About', link: '/about' }
     ]
