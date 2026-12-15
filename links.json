@@ -1,0 +1,39 @@
+{
+  "friends": [
+    {
+      "id_name": "eval-hubs",
+      "desc": "Primary open-world robot & agent evaluation hubs",
+      "link_list": [
+        {
+          "name": "Inspect AI (UK AISI)",
+          "intro": "Open-source framework for large language model & embodied agent evaluations",
+          "link": "https://inspect.aisi.org.uk/",
+          "avatar": "https://avatars.githubusercontent.com/u/158765417?s=200&v=4"
+        },
+        {
+          "name": "RoboArena",
+          "intro": "Distributed real-world evaluation of generalist robot policies",
+          "link": "https://robo-arena.github.io/",
+          "avatar": "https://avatars.githubusercontent.com/u/171625420?s=200&v=4"
+        }
+      ]
+    },
+    {
+      "id_name": "inactive-links",
+      "desc": "Archived links",
+      "link_list": []
+    },
+    {
+      "id_name": "special-links",
+      "desc": "Stack",
+      "link_list": [
+        {
+          "name": "Astro",
+          "intro": "The web framework for content-driven websites",
+          "link": "https://astro.build/",
+          "avatar": "https://avatars.githubusercontent.com/u/44914786?s=200&v=4"
+        }
+      ]
+    }
+  ]
+}
