@@ -1,0 +1,39 @@
+---
+import { Timeline } from 'astro-pure/user'
+import PageLayout from '@/layouts/CommonPage.astro'
+
+const headings = [
+  { depth: 2, slug: 'mission', text: 'Mission' },
+  { depth: 2, slug: 'methodology', text: 'Methodology' },
+  { depth: 2, slug: 'site', text: 'About This Site' }
+]
+---
+
+<PageLayout title='About' {headings}>
+  <p>
+    Hi, I’m <strong>Vincent Zheng</strong>. I work on <strong>Robot Agents &amp; Real-World Evaluation</strong> — bridging the gap between promising multimodal/embodied models and dependable physical execution in unstructured environments.
+  </p>
+
+  <h2 id='mission'>Mission</h2>
+  <p>
+    In real-world robotics, single-run demos are easy to cherry-pick, while deployment failures hide in initial-state drift, sensor blind spots, optimistic VLM judges, and harness bugs. My focus is building <strong>closed-loop evaluation infrastructure</strong> that turns field failures into actionable engineering signal.
+  </p>
+
+  <h2 id='methodology'>Methodology</h2>
+  <ul>
+    <li><strong>Closed-Loop First</strong>: <code>Real-World Goal → Benchmark → Robot Agent Dev → Robot Eval Harness → Diagnostic Report</code>.</li>
+    <li><strong>Harness vs. Agent Separation</strong>: Treat evaluation harnesses as tested software; falsify infrastructure false-positives before blaming the agent.</li>
+    <li><strong>Physical End-State over Self-Reports</strong>: Grade objective physical outcomes and multi-trial consistency (<code>pass^k</code>), never optimistic single-shot scores alone.</li>
+    <li><strong>Progressive Disclosure (L1 / L2 / L3)</strong>: Store full raw evidence (L3), surface high-signal summaries first (L1), and drill into causal transcripts on demand (L2).</li>
+  </ul>
+
+  <h2 id='site'>About This Site</h2>
+  <Timeline
+    events={[
+      {
+        date: '2026-12',
+        content: 'Launched unified personal homepage and Open-World Robot Evaluation Knowledge System powered by Astro Pure.'
+      }
+    ]}
+  />
+</PageLayout>

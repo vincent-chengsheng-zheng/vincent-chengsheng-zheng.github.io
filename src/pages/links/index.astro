@@ -1,0 +1,19 @@
+---
+import links from '@/public/links.json'
+import PageLayout from '@/layouts/CommonPage.astro'
+import FriendList from '@/components/links/FriendList.astro'
+
+const headings = [
+  { depth: 2, slug: 'eval-hubs', text: 'Evaluation Hubs' },
+  { depth: 2, slug: 'stack', text: 'Site Stack' }
+]
+
+const { friends } = links
+---
+
+<PageLayout title='Links' {headings}>
+  <h2 id='eval-hubs'>Evaluation Hubs</h2>
+  <FriendList list={friends[0]} />
+  <h2 id='stack'>Site Stack</h2>
+  <FriendList list={friends[2]} />
+</PageLayout>

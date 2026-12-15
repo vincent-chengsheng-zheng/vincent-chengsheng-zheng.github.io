@@ -1,0 +1,63 @@
+---
+import PageLayout from '@/layouts/CommonPage.astro'
+import ProjectSection from '@/components/projects/ProjectSection.astro'
+
+const headings = [
+  { depth: 2, slug: 'embodied-ai', text: 'Embodied AI & Robotics' },
+  { depth: 2, slug: 'engineering', text: 'AI Engineering & Systems' }
+]
+---
+
+<PageLayout title='Projects' {headings}>
+  <p>
+    Open-source explorations across embodied multimodal perception, multi-robot autonomy, and high-signal AI engineering workflows.
+  </p>
+
+  <h2 id='embodied-ai'>Embodied AI &amp; Robotics</h2>
+  <ProjectSection
+    projects={[
+      {
+        name: 'SPATIAL-LLAVA',
+        description: 'Spatial reasoning and multimodal visual grounding for embodied perception.',
+        links: [{ type: 'github', href: 'https://github.com/vincent-chengsheng-zheng/SPATIAL-LLAVA' }]
+      },
+      {
+        name: 'multi-robot-search-rescue',
+        description: 'Multi-robot coordination and autonomous search-and-rescue planning.',
+        links: [{ type: 'github', href: 'https://github.com/vincent-chengsheng-zheng/multi-robot-search-rescue' }]
+      },
+      {
+        name: 'visual-grounding-api',
+        description: 'Service interface for open-vocabulary visual grounding in robotic workflows.',
+        links: [{ type: 'github', href: 'https://github.com/vincent-chengsheng-zheng/visual-grounding-api' }]
+      },
+      {
+        name: 'Locate3D_test',
+        description: '3D spatial localization experiments for physical scene understanding.',
+        links: [{ type: 'github', href: 'https://github.com/vincent-chengsheng-zheng/Locate3D_test' }]
+      }
+    ]}
+  />
+
+  <h2 id='engineering'>AI Engineering &amp; Systems</h2>
+  <ProjectSection
+    class='my-2'
+    projects={[
+      {
+        name: 'ai_work_station',
+        description: 'Personal AI engineering and layered knowledge workflow experiments.',
+        links: [{ type: 'github', href: 'https://github.com/vincent-chengsheng-zheng/ai_work_station' }]
+      },
+      {
+        name: 'rl-paddle-duel',
+        description: 'Reinforcement learning policy training and competitive evaluation sandbox.',
+        links: [{ type: 'github', href: 'https://github.com/vincent-chengsheng-zheng/rl-paddle-duel' }]
+      },
+      {
+        name: 'sleeping-disorder-mlops',
+        description: 'End-to-end MLOps pipeline with reproducible evaluation and monitoring.',
+        links: [{ type: 'github', href: 'https://github.com/vincent-chengsheng-zheng/sleeping-disorder-mlops' }]
+      }
+    ]}
+  />
+</PageLayout>

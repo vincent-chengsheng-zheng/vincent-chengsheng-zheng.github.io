@@ -1,0 +1,29 @@
+---
+import { Button } from 'astro-pure/user'
+import { cn } from 'astro-pure/utils'
+import PageLayout from '@/layouts/BaseLayout.astro'
+import { integ } from '@/site-config'
+
+import DocsContents from './DocsContents.astro'
+
+const meta = {
+  title: 'Knowledge System',
+  description: 'Structured knowledge system on Robot Agent & Real-World Evaluation'
+}
+---
+
+<PageLayout {meta}>
+  <Button title='Back' href='/' variant='back' />
+  <main class='mt-6 lg:mt-10'>
+    <div id='content-header' class='animate'>
+      <h1 class='mb-3 text-3xl font-medium'>Robot Agent &amp; Evaluation Knowledge System</h1>
+      <p class='text-sm text-muted-foreground'>
+        A living, primary-source-verified map of evaluation harnesses, physical benchmarks, judge reliability, and real-world deployment loops.
+      </p>
+    </div>
+
+    <div id='content' class={cn('animate mt-8 max-w-none md:min-w-[45ch]', integ.typography.class)}>
+      <DocsContents title={false} />
+    </div>
+  </main>
+</PageLayout>
